@@ -2066,24 +2066,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/geologica@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/geologica@npm:5.3.1"
-  checksum: 10c0/577d903497bc965801c8f36fd27cf21ebc33b1129a7c9f23b9d759e72e6fc8a90518d5565c82b8afa20c0fb53b011f90f2f9b79bbc35aea73c2098546c7866ec
+"@fontsource/geologica@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/geologica@npm:6.0.0"
+  checksum: 10c0/092c6e5426685a7eccd503db9ce4044fbea094c464da9e514d50e4d6fc42d7fa48775e459a88f4f715e052d7fe9a30ce726f7dc7968f66158633028f0b6b002b
   languageName: node
   linkType: hard
 
-"@fontsource/ibm-plex-sans@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/ibm-plex-sans@npm:5.3.1"
-  checksum: 10c0/23546515731eb1c3dfdbbf30a4b3fd1f816630bfd1f6b396067223245d45e69b39d98604387415ad9f72587021ed04425c77a42d853716393742ed98900d1136
+"@fontsource/ibm-plex-sans@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/ibm-plex-sans@npm:6.0.0"
+  checksum: 10c0/8637e3bfdcfac170b150c185cfa3505740d68188266f4001a594dc9d2dffe1f49fdd5a37b6867e732e37815501517fc38919bc771a2b17036f2d328f33a18787
   languageName: node
   linkType: hard
 
-"@fontsource/roboto@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/roboto@npm:5.3.1"
-  checksum: 10c0/f16d810cf234b42fe5de8663bb81bb4629b7714d6dd9fdb6ce1e363645b2a419eb52ae3a18e526248f979845a11e306610dc575a0e4e04b8bc6eabac91954d46
+"@fontsource/roboto@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/roboto@npm:6.0.0"
+  checksum: 10c0/d474d9508f4219a18323f1dc8dcdf87dd07cba1a22e05d4b144c3da576c5a379f11aaec838a306fad6d1b43b0313b8f909d5b3558de7cdfa4b4d6ea3b6e637d8
   languageName: node
   linkType: hard
 
@@ -18614,9 +18614,9 @@ __metadata:
     "@filigran/chatbot": "npm:17.0.0"
     "@filigran/chatbot-legacy": "npm:@filigran/chatbot@1.1.2"
     "@filigran/design-system": "npm:2.0.0"
-    "@fontsource/geologica": "npm:5.3.1"
-    "@fontsource/ibm-plex-sans": "npm:5.3.1"
-    "@fontsource/roboto": "npm:5.3.1"
+    "@fontsource/geologica": "npm:6.0.0"
+    "@fontsource/ibm-plex-sans": "npm:6.0.0"
+    "@fontsource/roboto": "npm:6.0.0"
     "@graphiql/toolkit": "npm:1.2.0"
     "@hello-pangea/dnd": "npm:18.0.1"
     "@jsonforms/core": "npm:3.9.0"
